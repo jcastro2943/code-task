@@ -1,0 +1,9 @@
+{
+  "catalog": "finance_prod",
+  "owner": "grp-finance-owners",
+  "owner_type": "GROUP",
+  "grants": [
+    {"principal": "grp-finance-engineers", "privileges": ["USE_CATALOG"]},
+    {"principal": "grp-finance-analysts", "privileges": ["USE_CATALOG"]}
+  ]
+}

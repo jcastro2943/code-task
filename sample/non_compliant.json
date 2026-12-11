@@ -1,0 +1,9 @@
+{
+  "catalog": "finance_prod",
+  "owner": "user@company.com",
+  "owner_type": "USER",
+  "grants": [
+    {"principal": "account users", "privileges": ["USE_CATALOG", "MODIFY"]},
+    {"principal": "grp-finance-analysts", "privileges": ["SELECT", "MODIFY"]}
+  ]
+}

@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate*
+*.tfplan
+*.plan
+*.tfvars
+*.tfvars.json
+.env
+.databrickscfg
