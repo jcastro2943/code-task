@@ -1,4 +1,4 @@
-# Terraform Infrastructure & Compliance
+# Databricks Governance and Compliance
 
 ## Prerequisites
 
